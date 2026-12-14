@@ -1,5 +1,13 @@
 # Churn Signal Radar — Zion Tech Group
 
+## Published time calculator
+
+Time a review of one account after a drop in usage. The example uses an editable time reduction of 12%. Measure real results in a pilot. The capabilities described under the project concept below are outside the scope of this calculator.
+
+[English](https://ziontechgroup.com/churn-signal-radar/) · [Português](https://ziontechgroup.com/zion-app-network/lab/pt/churn-signal-radar.html) · [Español](https://ziontechgroup.com/zion-app-network/lab/es/churn-signal-radar.html) · [Français](https://ziontechgroup.com/zion-app-network/lab/fr/churn-signal-radar.html) · [Deutsch](https://ziontechgroup.com/zion-app-network/lab/de/churn-signal-radar.html) · [Directory](https://ziontechgroup.com/zion-app-network/projects-en.html#p-churn-signal-radar)
+
+## Project concept
+
 AI churn-signal radar — product usage + sentiment early warning for customer churn — part of the **Zion App Network**.
 
 - 🌐 Live app: https://ziontechgroup.com/churn-signal-radar/
@@ -8,11 +16,11 @@ AI churn-signal radar — product usage + sentiment early warning for customer c
 - 🧰 All tools: https://ziontechgroup.com/tools/
 - 🕸️ Network hub: https://ziontechgroup.com/zion-app-network/ · [GitHub](https://github.com/Zion-support/zion-app-network)
 
-## What it does
+### Intended use
 
 Churn Signal Radar fuses product usage trends, support sentiment, billing signals, and engagement drops into an early-warning score per account — weeks before the renewal conversation goes cold.
 
-## Key features
+### Proposed features
 
 - **Multi-signal scoring** — usage, sentiment, tickets, billing in one score.
 - **Leading-indicator alerts** — login drops, champion exits, feature abandonment.
